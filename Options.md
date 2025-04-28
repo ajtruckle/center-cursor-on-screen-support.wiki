@@ -4,15 +4,11 @@
 
 The Options window allows you to fully customize your Alarm Clock experience. You can personalize the display appearance, configure alarm sounds (supporting both WAV and MP3 formats), and set application preferences for how the clock behaves on your system.
 
-&nbsp;
-
 ## Display Customization
 
 ### Colour Schemes
 
 Choose from several display styles to match your preferences:
-
-&nbsp;
 
 * **LED-style displays** (Red/Yellow/Green) with black background - classic digital clock look
 * **LCD-style displays** with light backgrounds - clean, modern appearance
