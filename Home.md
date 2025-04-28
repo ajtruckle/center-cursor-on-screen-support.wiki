@@ -1,6 +1,8 @@
-## Overview  
-The Alarm Clock application allows you to set alarms, enable/disable chimes, and configure snooze settings. The interface displays the current time and provides options for customization.  
+# Overview
 
+![Screenshot of the Alarm Clock window](<lib/AlarmClockWindow.png>)
+
+The Alarm Clock application allows you to set alarms, enable/disable chimes, and configure snooze settings. The interface displays the current time and provides options for customization.
 
 ## Features
 
@@ -48,4 +50,3 @@ The Alarm Clock application allows you to set alarms, enable/disable chimes, and
 * Chime not working? Verify Chime On/Off is turned on and the volume is up.
 
 For further assistance, refer to the user manual or contact support.
-

@@ -3,3 +3,4 @@
 ## Table of contents
 
 - [Overview](<Overview>)
+- [Options](<Options>)

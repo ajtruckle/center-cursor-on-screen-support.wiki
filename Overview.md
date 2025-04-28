@@ -1,5 +1,7 @@
 # Overview
 
+![Screenshot of the Alarm Clock window](<lib/AlarmClockWindow.png>)
+
 The Alarm Clock application allows you to set alarms, enable/disable chimes, and configure snooze settings. The interface displays the current time and provides options for customization.
 
 ## Features
