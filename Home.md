@@ -48,5 +48,3 @@ The Alarm Clock application allows you to set alarms, enable/disable chimes, and
 
 * Alarm not sounding? Ensure Alarm On/Off is enabled and the correct time is set.
 * Chime not working? Verify Chime On/Off is turned on and the volume is up.
-
-For further assistance, refer to the user manual or contact support.
