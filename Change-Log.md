@@ -53,4 +53,6 @@ Available options:
 - About
 - Automatically Start
 - Display Monitor Coordinate Info
+  - Shows monitor coordinate details.
+  - Copies the information to the clipboard.
 - Exit
