@@ -26,7 +26,19 @@ When enabled, the application starts automatically when you log in to Windows.
 
 ### Display Monitor Coordinate Info
 
-Shows monitor coordinate information useful for checking display layouts.
+The **Display Monitor Coordinate Info** option displays the position and size of each detected monitor.
+
+![Monitor Coordinate Info](https://github.com/user-attachments/assets/755cf420-60ee-4cec-b1c1-59b1bc842f0a)
+
+The information shows:
+
+- Monitor name
+- Left (L) coordinate
+- Top (T) coordinate
+- Right (R) coordinate
+- Bottom (B) coordinate
+
+This information can help diagnose multi-monitor layouts and coordinate-related issues.
 
 ### Exit
 
