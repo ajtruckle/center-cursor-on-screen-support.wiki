@@ -1,4 +1,4 @@
-# Using Center Cursor on Screen
+# Using Center Cursor
 
 Start the application and it will detect your connected monitors.
 
@@ -6,9 +6,9 @@ The main window shows each available display.
 
 Select the required monitor shortcut and the mouse pointer will move to the centre of that screen.
 
-## System Tray Menu
+## Running in the Background
 
-Center Cursor on Screen runs in the Windows notification area.
+After starting, Center Cursor on Screen runs from the Windows notification area.
 
 Right-click the tray icon to access options:
 
@@ -22,13 +22,11 @@ Displays information about the application.
 
 ### Automatically Start
 
-When enabled, Center Cursor on Screen will start automatically when you log in to Windows.
+When enabled, the application starts automatically when you log in to Windows.
 
 ### Display Monitor Coordinate Info
 
-Shows monitor coordinate information to help identify display positions.
-
-This can be useful when troubleshooting multi-monitor setups.
+Shows monitor coordinate information useful for checking display layouts.
 
 ### Exit
 
