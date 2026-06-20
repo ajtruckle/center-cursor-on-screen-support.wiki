@@ -1,7 +1,6 @@
 # Center Cursor on Screen
 
 * [Home](Home)
-* [Introduction](Introduction)
 
 ## Getting Started
 
