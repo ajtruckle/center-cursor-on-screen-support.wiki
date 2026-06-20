@@ -6,18 +6,16 @@
 ## Getting Started
 
 * [Installation](Installation)
-* [First Use](First-Use)
 
 ## Using the Application
 
-* [Keyboard Shortcuts](Keyboard-Shortcuts)
+* [Using Center Cursor](Using-Center-Cursor)
 * [Multiple Monitors](Multiple-Monitors)
-* [Settings](Settings)
+* [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 ## Help
 
 * [Troubleshooting](Troubleshooting)
-* [FAQ](FAQ)
 
 ---
 
