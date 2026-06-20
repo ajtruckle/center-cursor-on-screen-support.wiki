@@ -12,7 +12,7 @@ After starting, Center Cursor on Screen runs from the Windows notification area.
 
 Right-click the tray icon to access options:
 
-![System Tray Context Menu](https://github.com/user-attachments/assets/a84182a0-c208-4d9a-b509-f610d886129a)
+![System Tray Context Menu](https://github.com/user-attachments/assets/a52162bd-e55f-4522-b99c-e0627bc0a958)
 
 Available options:
 
