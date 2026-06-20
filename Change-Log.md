@@ -37,3 +37,20 @@ Due to issues with the previous installer, uninstall the existing version before
 
 - Installer now defaults to the x64 Program Files folder.
 - Installation logs are now saved:
+
+`%programdata%\Center Mouse on Screen\Installation Logs`
+
+- Installer detects if the application is already running and stops.
+- Installer offers to automatically start the application when the user logs in.
+- Installer offers to launch the application after the installation has finished.
+
+### System Tray
+
+- Added a new context menu to the system tray (Notification Area).
+
+Available options:
+
+- About
+- Automatically Start
+- Display Monitor Coordinate Info
+- Exit
