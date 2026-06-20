@@ -10,6 +10,10 @@ Select the required monitor shortcut and the mouse pointer will move to the cent
 
 After starting, Center Cursor on Screen runs from the Windows notification area.
 
+![Center Cursor on Screen system tray icon](https://github.com/user-attachments/assets/94990d02-5061-487a-93f3-a547ff4c1df9)
+
+The application continues running in the background and waits for the configured keyboard shortcuts.
+
 Right-click the tray icon to access options:
 
 ![System Tray Context Menu](https://github.com/user-attachments/assets/a52162bd-e55f-4522-b99c-e0627bc0a958)
