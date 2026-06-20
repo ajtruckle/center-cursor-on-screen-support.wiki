@@ -17,6 +17,10 @@
 
 * [Troubleshooting](Troubleshooting)
 
+## Reference
+
+* [Change Log](Change-Log)
+
 ---
 
 * [← Software Wiki Home](Home)
