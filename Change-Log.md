@@ -1,5 +1,9 @@
 # Change Log
 
+This page lists changes and improvements made to Center Cursor on Screen.
+
+---
+
 ## Version 1.2.0
 
 ### Changes
